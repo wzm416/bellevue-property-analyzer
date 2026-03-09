@@ -945,11 +945,10 @@ def render_recommendation_tab(appreciation, discount_rate, params):
                 f"That's {fmt_currency(-annual_net)} annually out of pocket.",
             ]),
             html.Li([
-                html.Strong("New baby: "),
-                "With a baby coming in 2026, reducing monthly obligations by ~$3,065/month ",
-                "provides financial flexibility. Selling frees up ~",
+                html.Strong("Cash equity: "),
+                "Selling frees up ~",
                 fmt_currency(comp.iloc[0]["cash_after_mortgage"] if not comp.empty else 0),
-                " in cash equity.",
+                " in cash (after paying off the mortgage and taxes).",
             ]),
             html.Li([
                 html.Strong("Opportunity cost: "),
